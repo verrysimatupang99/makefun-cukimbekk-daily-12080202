@@ -1,0 +1,11 @@
+{
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "build": "node main.ts",
+    "verify": "node test/verify.ts"
+  },
+  "engines": {
+    "node": ">=22.18"
+  }
+}
